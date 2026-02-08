@@ -1,4 +1,5 @@
 ## Hi there 👋
+Hi my name Lin an data scientist
 
 <!--
 **linttg/linttg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
